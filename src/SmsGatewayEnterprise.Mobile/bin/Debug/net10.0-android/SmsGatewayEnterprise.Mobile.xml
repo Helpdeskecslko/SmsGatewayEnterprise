@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SmsGatewayEnterprise.Mobile</name>
+    </assembly>
+    <members>
+        <member name="T:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.ApiBaseUrl">
+            <inheritdoc cref="F:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel._apiBaseUrl"/>
+        </member>
+        <member name="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.ApiKey">
+            <inheritdoc cref="F:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel._apiKey"/>
+        </member>
+        <member name="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.StatusMessage">
+            <inheritdoc cref="F:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel._statusMessage"/>
+        </member>
+        <member name="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.IsBusy">
+            <inheritdoc cref="F:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel._isBusy"/>
+        </member>
+        <member name="F:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.saveSettingsCommand">
+            <summary>The backing field for <see cref="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.SaveSettingsCommand"/>.</summary>
+        </member>
+        <member name="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.SaveSettingsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.SaveSettingsAsync"/>.</summary>
+        </member>
+        <member name="F:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.refreshCommand">
+            <summary>The backing field for <see cref="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.RefreshCommand"/>.</summary>
+        </member>
+        <member name="P:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.RefreshCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:SmsGatewayEnterprise.Mobile.ViewModels.MainViewModel.RefreshAsync"/>.</summary>
+        </member>
+        <member name="T:SmsGatewayEnterprise.Mobile.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ApiBaseUrl">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ApiBaseUrl" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ApiKey">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ApiKey" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.StatusMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "StatusMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ApiBaseUrl">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ApiBaseUrl" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ApiKey">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ApiKey" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.StatusMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "StatusMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+    </members>
+</doc>

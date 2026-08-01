@@ -1,0 +1,24 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc647ff598fd6c3d21f4" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="SmsGatewayEnterprise.Mobile.MainActivity, SmsGatewayEnterprise.Mobile">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc647ff598fd6c3d21f4" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="SmsGatewayEnterprise.Mobile.MainApplication, SmsGatewayEnterprise.Mobile" application_constructor="MainApplication" />
+    <type name="SmsBroadcastReceiver" package="crc64811948caadc8e0a4" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="android.content.BroadcastReceiver" partial_assembly_qualified_name="SmsGatewayEnterprise.Mobile.Platforms.Android.Receivers.SmsBroadcastReceiver, SmsGatewayEnterprise.Mobile">
+      <constructors>
+        <constructor name="SmsBroadcastReceiver" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="onReceive" method="n_onReceive:(Landroid/content/Context;Landroid/content/Intent;)V:GetOnReceive_Landroid_content_Context_Landroid_content_Intent_Handler" jni_signature="(Landroid/content/Context;Landroid/content/Intent;)V" params="android.content.Context p0, android.content.Intent p1" retval="void" is_dynamically_registered="True" super_call="p0, p1" activate_call="p0, p1" />
+      </methods>
+    </type>
+  </jcw-types>
+  <acw-types partial-assembly-name="SmsGatewayEnterprise.Mobile" module-name="SmsGatewayEnterprise.Mobile.dll">
+    <type assembly-qualified-name="SmsGatewayEnterprise.Mobile.MainActivity, SmsGatewayEnterprise.Mobile, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="smsgatewayenterprise.mobile.MainActivity" java-key="crc647ff598fd6c3d21f4.MainActivity" managed-key="SmsGatewayEnterprise.Mobile.MainActivity" partial-assembly-qualified-name="SmsGatewayEnterprise.Mobile.MainActivity, SmsGatewayEnterprise.Mobile" />
+    <type assembly-qualified-name="SmsGatewayEnterprise.Mobile.MainApplication, SmsGatewayEnterprise.Mobile, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="smsgatewayenterprise.mobile.MainApplication" java-key="crc647ff598fd6c3d21f4.MainApplication" managed-key="SmsGatewayEnterprise.Mobile.MainApplication" partial-assembly-qualified-name="SmsGatewayEnterprise.Mobile.MainApplication, SmsGatewayEnterprise.Mobile" />
+    <type assembly-qualified-name="SmsGatewayEnterprise.Mobile.Platforms.Android.Receivers.SmsBroadcastReceiver, SmsGatewayEnterprise.Mobile, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="smsgatewayenterprise.mobile.platforms.android.receivers.SmsBroadcastReceiver" java-key="crc64811948caadc8e0a4.SmsBroadcastReceiver" managed-key="SmsGatewayEnterprise.Mobile.Platforms.Android.Receivers.SmsBroadcastReceiver" partial-assembly-qualified-name="SmsGatewayEnterprise.Mobile.Platforms.Android.Receivers.SmsBroadcastReceiver, SmsGatewayEnterprise.Mobile" />
+  </acw-types>
+</api>

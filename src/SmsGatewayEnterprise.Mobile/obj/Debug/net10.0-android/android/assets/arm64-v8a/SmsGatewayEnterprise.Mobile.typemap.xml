@@ -1,0 +1,12 @@
+<api type="debug" assembly-name="SmsGatewayEnterprise.Mobile" mvid="d6c2e24171454e3da8344a0d1e50901f">
+  <java-to-managed>
+    <entry java-name="crc647ff598fd6c3d21f4/MainActivity" managed-name="SmsGatewayEnterprise.Mobile.MainActivity, SmsGatewayEnterprise.Mobile" managed-type-token-id="33554444" />
+    <entry java-name="crc647ff598fd6c3d21f4/MainApplication" managed-name="SmsGatewayEnterprise.Mobile.MainApplication, SmsGatewayEnterprise.Mobile" managed-type-token-id="33554445" />
+    <entry java-name="crc64811948caadc8e0a4/SmsBroadcastReceiver" managed-name="SmsGatewayEnterprise.Mobile.Platforms.Android.Receivers.SmsBroadcastReceiver, SmsGatewayEnterprise.Mobile" managed-type-token-id="33554455" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc647ff598fd6c3d21f4/MainActivity" managed-name="SmsGatewayEnterprise.Mobile.MainActivity, SmsGatewayEnterprise.Mobile" managed-type-token-id="33554444" />
+    <entry java-name="crc647ff598fd6c3d21f4/MainApplication" managed-name="SmsGatewayEnterprise.Mobile.MainApplication, SmsGatewayEnterprise.Mobile" managed-type-token-id="33554445" />
+    <entry java-name="crc64811948caadc8e0a4/SmsBroadcastReceiver" managed-name="SmsGatewayEnterprise.Mobile.Platforms.Android.Receivers.SmsBroadcastReceiver, SmsGatewayEnterprise.Mobile" managed-type-token-id="33554455" />
+  </managed-to-java>
+</api>

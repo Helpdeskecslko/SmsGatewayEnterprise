@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:SmsGatewayEnterprise.Mobile.ViewModels"
+             x:Class="SmsGatewayEnterprise.Mobile.MainPage"
+             Title="SmsGatewayEnterprise">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="SmsGatewayEnterprise" FontSize="28" FontAttributes="Bold" />
+            <Label Text="Receives inbound SMS messages on Android and uploads them securely to a remote API in real time." TextColor="#6b7280" />
+
+            <Border Padding="16" StrokeThickness="1" StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="API Configuration" FontAttributes="Bold" />
+                    <Entry Text="{Binding ApiBaseUrl}" Placeholder="https://your-api.example.com" />
+                    <Entry Text="{Binding ApiKey}" Placeholder="API key" IsPassword="True" />
+                    <Button Text="Save Settings" Command="{Binding SaveSettingsCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="16" StrokeThickness="1" StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="Status" FontAttributes="Bold" />
+                    <Label Text="{Binding StatusMessage}" />
+                    <ActivityIndicator IsRunning="{Binding IsBusy}" />
+                    <Button Text="Refresh" Command="{Binding RefreshCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="16" StrokeThickness="1" StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Recent Messages" FontAttributes="Bold" />
+                    <CollectionView ItemsSource="{Binding Messages}">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Border Margin="0,0,0,8" Padding="10" StrokeThickness="1" StrokeShape="RoundRectangle 8">
+                                    <VerticalStackLayout>
+                                        <Label Text="{Binding Sender}" FontAttributes="Bold" />
+                                        <Label Text="{Binding Body}" MaxLines="3" />
+                                        <Label Text="{Binding ReceivedAtUtc, StringFormat='Received {0:yyyy-MM-dd HH:mm:ss} UTC'}" FontSize="12" TextColor="#6b7280" />
+                                        <Label Text="{Binding IsUploaded, StringFormat='Uploaded: {0}'}" FontSize="12" />
+                                    </VerticalStackLayout>
+                                </Border>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
